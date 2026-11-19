@@ -7,6 +7,7 @@ requires-python = ">=3.11"
 license = { file = "LICENSE" }
 dependencies = [
     "differ-pld4e-schemas",
+    "laeds-tools",
     "nomad-gui==2.0.0rc2",
     "nomad-lab[infrastructure]==2.0.1",
     "nomad-material-processing",
@@ -23,6 +24,7 @@ nomad-external-eln-integrations = { git = "https://github.com/FAIRmat-NFDI/nomad
 nomad-material-processing = { workspace = true }
 differ-pld4e-schemas = { workspace = true }
 nomad-lab = { workspace = true }
+laeds-tools = { workspace = true }
 
 [tool.uv]
 extra-index-url = [
